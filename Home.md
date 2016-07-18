@@ -5,4 +5,4 @@
 - [tasks](tasks)
 
 ## Tips and tricks
-- [Windows XP](winxp)
+- [Windows XP](How-to-get-a-Windows-XP-box-in-Vagrant)
