@@ -1,7 +1,7 @@
 ## `moirai.ini` documentation:
 - [Cluster](cluster)
 - [machines](machines)
-- [scenario](scenario)
+- [Scenario](scenario)
 - [tasks](tasks)
 
 ## Tips and tricks
