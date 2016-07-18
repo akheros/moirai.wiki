@@ -1,3 +1,5 @@
+# How to get a Windows XP box in Vagrant
+
 Getting windows XP to play nice with vagrant and WinRM is not always easy. These 
 steps have been known to work. YMMV.
 
